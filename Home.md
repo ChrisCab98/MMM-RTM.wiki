@@ -19,11 +19,11 @@ line : [
 `
 
 
-## Trouvez le "refPoint" de votre arrêt 
+## Trouvez le "pointRef" de votre arrêt 
 1. Rendez-vous sur la page : https://www.lepilote.com
 2. Cliquez "Horaire"
 3. Sélectionnez "RTM" dans le champs "Réseau de transport" et renseignez la ligne souhaiter dans "Numéro ou nom de la ligne"
 4. Verifier que la direction prise est la bonne, sinon modifiez la en cliquant sur "Modifier" et "Changer de direction"
 5.Ouvrez l'inspecteur web, et cherchez le fichier "GetAllItinary" dans la section "Réseau" (vous pouvez filtrez par XHR / Récupérer)
-6. Cherchez votre arrêt par sont nom et récupérez le "refPoint" associé.
+6. Cherchez votre arrêt par sont nom et récupérez le "pointRef" associé.
 
