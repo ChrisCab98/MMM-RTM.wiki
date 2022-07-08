@@ -3,20 +3,20 @@ Welcome to the MMM-RTM wiki!
 # Configuration
 Utilisez l'argument "line" sous forme de JSON suivant ce format : 
 
-`
+```
 line : [
-{"pointRef" : "00003493", "linePublicCode" : "M1"}
+    {"pointRef" : "00003493", "linePublicCode" : "M1"}
 ]
-`
+```
 
 Vous pouvez renseigner plusieurs lines a afficher de cette marnière : 
 
-`
+```
 line : [
-{"pointRef" : "00003493", "linePublicCode" : "M1"},
-{"pointRef" : "00003424", "linePublicCode" : "M2"}
+    {"pointRef" : "00003493", "linePublicCode" : "M1"},
+    {"pointRef" : "00003424", "linePublicCode" : "M2"}
 ]
-`
+```
 
 
 ## Trouvez le "pointRef" de votre arrêt 
